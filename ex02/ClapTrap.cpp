@@ -7,7 +7,7 @@ ClapTrap::ClapTrap() : _name("Default"), _hit_points(10), _energy_points(10), _a
 
 ClapTrap::ClapTrap(std::string name) : _name(name), _hit_points(10), _energy_points(10), _attack_damage(0)
 {
-	std::cout << "ClapTrap Name constructor called\n";
+	std::cout << "ClapTrap Name constructor called\n" << std::endl;
 }
 
 ClapTrap::~ClapTrap( void)
